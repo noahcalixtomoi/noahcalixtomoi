@@ -34,7 +34,7 @@ Here you can write a brief introduction about who you are, your current goals, a
 ---
 
 ### 🤝 Let's connect
-<a href="https://instagram.com/ncm.xl11" target="_blank">
+<a href="https://instagram.com/noah._x11" target="_blank">
   <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
 </a>
 <a href="mailto:noahcalixtomoi@gmail.com" target="_blank">
